@@ -2,7 +2,7 @@
 G21 ; metric values
 G90 ; absolute positioning
 M82 ; set extruder to absolute mode
-M107 ; start with the fan off
+M106 ; start with the fan ON @ 100% for MS Hotend M2583-04
 ; confirm BL-touch safety
 M280 P0 S160 ; BL-Touch Alarm release
 G4 P100 ; Delay for BL-Touch homing
